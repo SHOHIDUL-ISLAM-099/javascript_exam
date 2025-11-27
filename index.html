@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Weather Forecast</title>
+<link rel="stylesheet" href="style.css" />
+<link rel="stylesheet" href="css/all.css">
+<link rel="stylesheet" href="css/bootstrap.css">
+<style>
+    li a:hover {
+        background-color: brown;
+    }
+</style>
+</head>
+<body>
+<nav class="navbar navbar-expand-md bg-dark navbar-dark">
+        <div class="container">
+            <a href="" class="navbar-brand">WEATHER<br>FORECAST</a>
+            <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav mx-auto">
+                    <li><a href="" class="nav-link">Home</a></li>
+                    <li><a href="" class="nav-link">About</a></li>
+                    <li><a href="" class="nav-link">Gallery</a></li>
+                    <li><a href="" class="nav-link">Contact</a></li>
+                </ul>
+
+                <ul class="navbar-nav">
+                    <li>
+                        <form action="" method="post">
+                            <div class="input-group">
+                                <input type="search" class="form-control" placeholder="Search text">
+                                <button type="button" class="btn btn-success">
+                                    <i class="fa fa-search"></i>
+                                </button>
+                            </div>
+                        </form>
+                    </li>
+                    <li><a href="" class="nav-link"><i class="fa-solid fa-lock"></i> Login</a></li>
+                    <li><a href="" class="nav-link"><i class="fa-solid fa-right-to-bracket"></i> Sing Up</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+<section class="py-5">
+
+<div class="container">
+      <main class="hero">
+    <div class="left">
+      <h1>WEATHER<br><span>FORECAST</span></h1>
+      <p class="lead">জেলা নির্বাচন করুন এবং সংশ্লিষ্ট current condition দেখুন।</p>
+
+      <div class="controls">
+        <label for="citySelect">District</label>
+        <select id="citySelect" aria-label="Select district">
+          <option value="">-- Select District --</option>
+          <option value="Dhaka">Dhaka</option>
+          <option value="Sylhet">Sylhet</option>
+          <option value="Khulna">Khulna</option>
+        </select>
+        <button id="showBtn">Show Weather</button>
+      </div>
+
+      <p id="error" class="error" role="alert" aria-live="polite"></p>
+
+      <div id="info" class="info" hidden>
+        <div class="info-left">
+          <div id="imgWrap" class="img-wrap">
+            <!-- img injected here -->
+          </div>
+        </div>
+        <div class="info-right">
+          <h2 id="cityName"></h2>
+          <p class="temp"><span id="tempVal"></span>°C</p>
+          <p id="condText" class="cond"></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="right">
+      <div class="sun-deco" aria-hidden="true">
+        <div class="center"></div>
+        <div class="ray r1"></div><div class="ray r2"></div><div class="ray r3"></div>
+        <div class="ray r4"></div><div class="ray r5"></div><div class="ray r6"></div>
+      </div>
+    </div>
+  </main>
+</div>
+
+</section>
+
+<script src="js/bootstrap.bundle.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
